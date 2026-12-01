@@ -1,0 +1,13 @@
+{
+  "part": "part1",
+  "version": "fixed1",
+  "N": 1,
+  "U": 1000,
+  "P": 20,
+  "F": 20,
+  "C": 1,
+  "prefix": "base",
+  "rep": 1,
+  "seconds": 45,
+  "host": "https://fixed1-dot-stately-bulwark-516101-v8.ew.r.appspot.com"
+}

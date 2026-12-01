@@ -1,0 +1,13 @@
+{
+  "part": "part3",
+  "version": "optimized1",
+  "N": 1,
+  "U": 1000,
+  "P": 20,
+  "F": 20,
+  "C": 4,
+  "prefix": "base",
+  "rep": 1,
+  "seconds": 45,
+  "host": "https://optimized1-dot-stately-bulwark-516101-v8.ew.r.appspot.com"
+}

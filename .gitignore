@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*.bak
+*.pre-retry
+*.pre-part2-fix
+README-preparatoire.md
+raw/seed-*.started
+
+README-original.md
+SUJET.md

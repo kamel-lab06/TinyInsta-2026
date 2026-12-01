@@ -1,0 +1,6 @@
+indexes:
+- kind: Post
+  properties:
+  - name: author
+  - name: created
+    direction: desc

@@ -1,0 +1,9 @@
+.git
+.gitignore
+bench/
+scripts/
+raw/
+figures/
+.venv/
+__pycache__/
+*.md
